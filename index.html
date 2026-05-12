@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku Puzzle Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sudoku Puzzle Generator</h1>
+        
+        <div class="controls">
+            <div class="difficulty-selector">
+                <label for="difficulty">Difficulty:</label>
+                <select id="difficulty">
+                    <option value="easy">Easy</option>
+                    <option value="medium" selected>Medium</option>
+                    <option value="hard">Hard</option>
+                    <option value="expert">Expert</option>
+                </select>
+            </div>
+            
+            <button id="newGameBtn" class="btn btn-primary">New Game</button>
+            <button id="solveBtn" class="btn btn-secondary">Solve</button>
+            <button id="resetBtn" class="btn btn-secondary">Reset</button>
+            <button id="checkBtn" class="btn btn-secondary">Check</button>
+        </div>
+
+        <div class="game-info">
+            <div class="timer">
+                <span>Time:</span>
+                <span id="timer">00:00</span>
+            </div>
+            <div class="status" id="status"></div>
+        </div>
+
+        <div class="sudoku-wrapper">
+            <div class="sudoku-grid" id="sudokuGrid"></div>
+        </div>
+
+        <div class="footer">
+            <p>Select a cell and type a number (1-9) or use arrow keys to navigate</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
